@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Engine — a clean, fast search homepage powered by Google.">
+  <title>Engine — Search</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <a class="wordmark" href="./" aria-label="Engine home"><span class="mark">E</span> Engine</a>
+      <nav aria-label="Quick links">
+        <a href="https://www.google.com/imghp" target="_blank" rel="noopener">Images</a>
+        <a href="https://news.google.com" target="_blank" rel="noopener">News</a>
+      </nav>
+    </header>
+
+    <section class="hero" aria-labelledby="headline">
+      <div class="orb orb-one"></div><div class="orb orb-two"></div>
+      <div class="eyebrow"><span class="pulse"></span> YOUR WEB STARTS HERE</div>
+      <h1 id="headline">Find your <span>next thing.</span></h1>
+      <p class="subtitle">A simpler starting point for everything you're curious about.</p>
+
+      <form id="search-form" class="search-box" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16.2 16.2 4.3 4.3"></path></svg>
+        <input id="query" name="q" type="search" placeholder="Search the web..." autocomplete="off" autofocus aria-label="Search the web">
+        <button id="clear" class="clear" type="button" aria-label="Clear search" hidden>×</button>
+        <button class="submit" type="submit" aria-label="Search">
+          <span>Search</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+        </button>
+      </form>
+
+      <div class="filters" role="group" aria-label="Search category">
+        <button class="filter active" data-mode="web" type="button"> <span>⌕</span> Web</button>
+        <button class="filter" data-mode="images" type="button"><span>▧</span> Images</button>
+        <button class="filter" data-mode="news" type="button"><span>▤</span> News</button>
+        <button class="filter" data-mode="videos" type="button"><span>▷</span> Videos</button>
+      </div>
+      <p class="hint" id="hint">Press <kbd>Enter ↵</kbd> to search with Google</p>
+    </section>
+
+    <section class="below">
+      <div class="section-heading">
+        <div><p class="overline">QUICK LAUNCH</p><h2>Pick up where you want.</h2></div>
+        <span class="tiny-label">YOUR SHORTCUTS</span>
+      </div>
+      <div class="shortcut-grid">
+        <a class="shortcut" href="https://www.youtube.com" target="_blank" rel="noopener"><span class="shortcut-icon youtube">▶</span><span><b>YouTube</b><small>Videos & creators</small></span><span class="external">↗</span></a>
+        <a class="shortcut" href="https://mail.google.com" target="_blank" rel="noopener"><span class="shortcut-icon gmail">✉</span><span><b>Gmail</b><small>Your inbox</small></span><span class="external">↗</span></a>
+        <a class="shortcut" href="https://drive.google.com" target="_blank" rel="noopener"><span class="shortcut-icon drive">◇</span><span><b>Drive</b><small>Files & documents</small></span><span class="external">↗</span></a>
+        <a class="shortcut" href="https://classroom.google.com" target="_blank" rel="noopener"><span class="shortcut-icon classroom">▣</span><span><b>Classroom</b><small>Schoolwork</small></span><span class="external">↗</span></a>
+      </div>
+    </section>
+
+    <footer><span><span class="footer-dot"></span> Engine is ready</span><span>Search powered by Google · <a href="https://www.google.com" target="_blank" rel="noopener">Google</a></span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
